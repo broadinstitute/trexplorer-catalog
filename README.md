@@ -21,9 +21,9 @@ See the `Using the TRExplorer Catalog` section of the manuscript below for pract
 ### Publication
 
 <b>Defining a tandem repeat catalog and variation clusters for genome-wide analyses and population databases</b><br />
-Ben Weisburd, Egor Dolzhenko, Mark F. Bennett, Matt C. Danzi, Adam English, Laurel Hiatt, Hope Tanudisastro, Nehir Edibe Kurtas, Helyaneh Ziaei Jam, Harrison Brand, Fritz J. Sedlazeck, Melissa Gymrek, Harriet Dashnow, Michael A. Eberle, Heidi L. Rehm
+Ben Weisburd, Egor Dolzhenko, Mark F. Bennett, Matt C. Danzi, Isaac R. L. Xu, Hope Tanudisastro, Bida Gu, Adam English, Laurel Hiatt, Tom Mokveld, Guilherme De Sena Brandine, Readman Chiu, Nehir Edibe Kurtas, Helyaneh Ziaei Jam, Harrison Brand, Indhu-Shree Rajan-Babu, Melanie Bahlo, Mark J. P. Chaisson, Stephan Züchner, Melissa Gymrek, Harriet Dashnow, Michael A. Eberle, Heidi L. Rehm
 
-[bioRxiv 2024.10.04.615514v5](https://www.biorxiv.org/content/10.1101/2024.10.04.615514v5)
+[AJHG 2026; 113(5):915-928](https://doi.org/10.1016/j.ajhg.2026.03.020)
 
 ----
 
