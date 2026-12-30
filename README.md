@@ -8,8 +8,8 @@ This repo contains a genome-wide TR catalog that stratifies TRs into 2 groups:
 
 The [http://trexplorer.broadinstitute.org](http://trexplorer.broadinstitute.org) companion portal supports interactive exploration, visualization, filtering, and export of the catalog.
 
-TRExplorer catalog [release v2.1](https://github.com/broadinstitute/trexplorer-catalog/releases/tag/v2.1) is now available. Compared to [v1.0](https://github.com/broadinstitute/trexplorer-catalog/releases/tag/v1.0), it:
-- adds more loci to substantially improve coverage of VNTRs and imperfect STRs.
+TRExplorer catalog [release v2.1](https://github.com/broadinstitute/trexplorer-catalog/releases/tag/v2.1) is now the latest version. Compared to [v1.0](https://github.com/broadinstitute/trexplorer-catalog/releases/tag/v1.0), it:
+- adds more loci to improve coverage of VNTRs and imperfect STRs.
 - includes `hg19` and `CHM13` versions in addition to `hg38`.
 - adds new annotations such as `CentromereAndSatelliteRegion`, `PseudoautosomalRegion`, and many others. See the [release notes](https://github.com/broadinstitute/trexplorer-catalog/releases/tag/v2.1) for more details.
 
