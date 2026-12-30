@@ -8,12 +8,12 @@ This repo contains a genome-wide TR catalog that stratifies TRs into 2 groups:
 
 The [http://trexplorer.broadinstitute.org](http://trexplorer.broadinstitute.org) companion portal supports interactive exploration, visualization, filtering, and export of the catalog.
 
-TRExplorer catalog [release v2.1](https://github.com/broadinstitute/trexplorer-catalog/releases/tag/v2.1) is now available. Compare to v1.0 it:
-- adds more loci to substantially improve coverage of VNTRs and imperfect STRs
+TRExplorer catalog [release v2.1](https://github.com/broadinstitute/trexplorer-catalog/releases/tag/v2.1) is now available. Compared to [v1.0](https://github.com/broadinstitute/trexplorer-catalog/releases/tag/v1.0), it:
+- adds more loci to substantially improve coverage of VNTRs and imperfect STRs.
 - includes `hg19` and `CHM13` versions in addition to `hg38`.
-- adds new annotations such as `CentromereAndSatelliteRegion`, `PseudoautosomalRegion`, and many others. See release notes for more details.
+- adds new annotations such as `CentromereAndSatelliteRegion`, `PseudoautosomalRegion`, and many others. See the [release notes](https://github.com/broadinstitute/trexplorer-catalog/releases/tag/v2.1) for more details.
 
-The v2.1 files are available for download in the Releases page of this github repo, via the [TRExplorer portal](http://trexplorer.broadinstitute.org), or in `gs://tandem-repeat-catalog/v2.1/`.
+The v2.1 files are available for download on the [Releases page](https://github.com/broadinstitute/trexplorer-catalog/releases) of this GitHub repo, via the [TRExplorer portal](http://trexplorer.broadinstitute.org), or in `gs://tandem-repeat-catalog/v2.1/`.
 
 ----
 
@@ -43,15 +43,15 @@ A genome-wide catalog would contain such entries for all repeat regions of inter
 
 ### v2.0 Catalog Construction
 
-See the [release notes](https://github.com/broadinstitute/tandem-repeat-catalogs/releases/tag/v2.0) 
+See the [release notes](https://github.com/broadinstitute/tandem-repeat-catalogs/releases/tag/v2.0).
 
 ### v1.0 Catalog Construction
 
 The genome-wide TR catalog was created by combining 4 source catalogs in order:
-1) [Known disease-associated loci](https://github.com/broadinstitute/str-analysis/blob/69dd90ecbc1dcbb23d5ca84ab4022850a283114f/str_analysis/variant_catalogs/variant_catalog_with_offtargets.GRCh37.json)
+1) [Known disease-associated loci](https://github.com/broadinstitute/str-analysis/blob/69dd90ecbc1dcbb23d5ca84ab4022850a283114f/str_analysis/variant_catalogs/variant_catalog_without_offtargets.GRCh38.json)
 2) [Illumina catalog of 174k polymorphic repeats](https://github.com/Illumina/RepeatCatalogs?tab=readme-ov-file) 
-3) All perfect repeats in hg38 that span ≥ 9bp and consist of at least 3 repeats of any motif between 1 and 1000 bp in size. These were identified using [ColabRepeatFinder](https://github.com/broadinstitute/colab-repeat-finder).
-4) Catalog of polymorphic loci computed by applying methods described in [[Weisburd et al. 2023](https://www.biorxiv.org/content/10.1101/2023.05.05.539588v1)] to 78 haplotype-resolved T2T assemblies from the HPRC and HGSVC
+3) All perfect repeats in hg38 that span ≥ 9 bp and consist of at least 3 repeats of any motif between 1 and 1000 bp in size. These were identified using [ColabRepeatFinder](https://github.com/broadinstitute/colab-repeat-finder).
+4) Catalog of polymorphic loci computed by applying methods described in [[Weisburd et al. 2023](https://www.biorxiv.org/content/10.1101/2023.05.05.539588v1)] to 78 haplotype-resolved T2T assemblies from the HPRC and HGSVC.
 
 The numbers (and %) of loci in the combined catalog that were added from each of the source catalogs were as follows:
 
@@ -61,11 +61,11 @@ The numbers (and %) of loci in the combined catalog that were added from each of
     4,391,197 out of 4,558,281 ( 96.3%) TRs from source 3: perfect repeats in hg38
       297,517 out of 1,937,805 ( 15.4%) TRs from source 4: polymorphic loci in 78 haplotype-resolved T2T assemblies
 ```
-The merging procedure involved taking all loci from the 1st catalog, then all non-duplicate loci from the next catalog, then from the third catalog and so on, in the order listed above. A locus was considered a duplicate if it overlapped a previously-added locus by at least 66% and the two loci had the same motif after cyclic shift and/or reverse complement (ie. CAG, AGC, GCA, CTG, TGC, GCT were considered to be the same motif). 
+The merging procedure involved taking all loci from the 1st catalog, then all non-duplicate loci from the next catalog, then from the third catalog and so on, in the order listed above. A locus was considered a duplicate if it overlapped a previously added locus by at least 66% and the two loci had the same motif after cyclic shift and/or reverse complement (ie. CAG, AGC, GCA, CTG, TGC, GCT were considered to be the same motif). 
 
 ### v1.0 Catalog Stats
 
-The following catalog stats for v1.0 were computed using [str_analysis/compute_catalog_stats.py](https://github.com/broadinstitute/str-analysis/blob/main/str_analysis/compute_catalog_stats.py):
+The following catalog stats for [v1.0](https://github.com/broadinstitute/trexplorer-catalog/releases/tag/v1.0) were computed using [str_analysis/compute_catalog_stats.py](https://github.com/broadinstitute/str-analysis/blob/main/str_analysis/compute_catalog_stats.py):
 
 ```
 Stats for repeat_catalog_v1.hg38.1_to_1000bp_motifs.EH.with_annotations.json.gz:
