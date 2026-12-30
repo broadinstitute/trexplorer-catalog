@@ -6,15 +6,14 @@ This repo contains a genome-wide TR catalog that stratifies TRs into 2 groups:
 1) isolated TRs suitable for traditional repeat copy number analysis using short-read or long-read data
 2) TRs embedded within wider polymorphic regions (ie. variation clusters) that are best studied through sequence-level analysis
 
-TRExplorer catalog [release v2.1](https://github.com/broadinstitute/trexplorer-catalog/releases/tag/v2.1) is now available. 
-
-Among other changes, it adds these annotation fields to the `*.EH.with_annotations.json.gz` and `*.EH.with_annotations.tsv.gz` files: `CentromereAndSatelliteRegion`, `PseudoautosomalRegion`, `UCSC_SegDupMaxSequenceIdentity` and `Vollger2022_SegDupMaxSequenceIdentity`. See its release notes for what each one holds.
-
-The v2.1 files in `gs://tandem-repeat-catalog/v2.1/` also include versions of the catalog for T2T-CHM13 (the `*.chm13.*` files, built by `run_all_steps_to_generate_the_CHM13_catalog.py`) and for hg19 (the `*.hg19.*` files, built by `run_all_steps_to_generate_the_hg19_catalog.py`), for example [TRExplorer.repeat_catalog_v2.1.hg19.1_to_1000bp_motifs.EH.with_annotations.json.gz](https://storage.googleapis.com/tandem-repeat-catalog/v2.1/TRExplorer.repeat_catalog_v2.1.hg19.1_to_1000bp_motifs.EH.with_annotations.json.gz). The hg19 catalog uses the b37 reference with chr-prefixed chromosome names and leaves out chrM. It combines, in order, the known disease-associated loci, Illumina's hg19 catalog of 174k polymorphic TRs, perfect repeats in hg19, and the hg38 catalog lifted over to hg19. In both catalogs, the `Hg38LocusId` and `Hg38LocusMatchType` fields give the matching locus in the hg38 catalog.
-
 The [http://trexplorer.broadinstitute.org](http://trexplorer.broadinstitute.org) companion portal supports interactive exploration, visualization, filtering, and export of the catalog.
 
-See the `Using the TRExplorer Catalog` section of the manuscript below for practical considerations on how to use these resources.
+TRExplorer catalog [release v2.1](https://github.com/broadinstitute/trexplorer-catalog/releases/tag/v2.1) is now available. Compare to v1.0 it:
+- adds more loci to substantially improve coverage of VNTRs and imperfect STRs
+- includes `hg19` and `CHM13` versions in addition to `hg38`.
+- adds new annotations such as `CentromereAndSatelliteRegion`, `PseudoautosomalRegion`, and many others. See release notes for more details.
+
+The v2.1 files are available for download in the Releases page of this github repo, via the [TRExplorer portal](http://trexplorer.broadinstitute.org), or in `gs://tandem-repeat-catalog/v2.1/`.
 
 ----
 
